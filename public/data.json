@@ -79,6 +79,14 @@
     "image": "https://img.alicdn.com/imgextra/i3/O1CN01zaxxvj1p4f0VrY17j_!!6000000005307-54-tps-180-180.apng",
     "status": "mostwanted"
   },
+    {
+    "id": 4,
+    "title": "Gemini",
+    "description": "Google's advanced multimodal AI.\nDeep integration with Google ecosystem and strong reasoning.",
+    "price": 20,
+    "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Google_Gemini_logo.svg/1200px-Google_Gemini_logo.svg.png",
+    "status": "popular"
+  },
   {
     "id": 11,
     "title": "Copilot",

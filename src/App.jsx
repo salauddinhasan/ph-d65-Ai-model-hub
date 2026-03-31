@@ -4,6 +4,7 @@ import Banner from "./component/Banner";
 import Card from "./component/Card";
 import NavBar from "./component/NavBar";
 import Cart from "./component/Cart";
+import Footer from "./component/Footer";
  
 
 const getData = async () => {
@@ -19,7 +20,7 @@ function App() {
  
   return (
     <div>
-      <NavBar />
+      <NavBar carts={carts}/>
       <Banner />
 
        
@@ -47,7 +48,9 @@ function App() {
       </Suspense>
 
 
-     {activeTab === 'Cart' && <Cart carts={carts} />}
+     {activeTab === 'Cart' && <Cart carts={carts} setCarts={setCarts}/>}
+
+     <Footer/>
 
     </div>
   );
